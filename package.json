@@ -1,0 +1,18 @@
+{
+  "name": "@jeff-aporta/geometry",
+  "version": "1.0.0",
+  "description": "Circle, Rectangle y Vec2 para hitboxes y colisiones 2D — sin p5.js",
+  "main": "dist/jeff-geometry.js",
+  "files": ["dist", "src"],
+  "scripts": {
+    "build": "node scripts/build.js",
+    "test": "node tests/run.js"
+  },
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/Jeff-Aporta/jeff-geometry.git"
+  },
+  "keywords": ["geometry", "collision", "aabb", "circle", "game-dev"],
+  "license": "MIT",
+  "author": "Jeffrey Agudelo"
+}
