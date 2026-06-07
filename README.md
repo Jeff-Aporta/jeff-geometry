@@ -24,9 +24,20 @@ Usada en [Flappy Bird (Jeff Aporta)](https://jeff-aporta.github.io/flappy-bird/)
 ### Circle
 `move`, `moveTo`, `resize`, `containsPoint`, `toRect`, `intersectsRect`, `collideRect`
 
-## Landing + demos
+## Publicar (GitHub + jsDelivr)
 
-GitHub Pages: `landing/index.html`
+```bash
+cd repos/jeff-geometry
+git remote add origin https://github.com/Jeff-Aporta/jeff-geometry.git
+git push -u origin master
+git tag v1.0.0 && git push origin v1.0.0
+```
+
+En GitHub: **Settings → Pages → GitHub Actions** (workflow `.github/workflows/pages.yml` despliega `landing/`).
+
+Landing: https://jeff-aporta.github.io/jeff-geometry/
+
+## Landing + demos
 
 Query params:
 - `?lib=rectangle` / `?lib=circle` / `?lib=all`
