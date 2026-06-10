@@ -1,0 +1,8 @@
+presentation/
+index.html
+tests/
+scripts/
+.github/
+thumb/
+*.html
+.gitignore

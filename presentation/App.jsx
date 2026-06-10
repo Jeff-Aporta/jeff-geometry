@@ -400,7 +400,14 @@ function App() {
             Flappy Bird (usa esta lib)
           </Button>
         </Stack>
-        <Box className="cdn-box">{CATALOG.meta.cdn}</Box>
+        <Stack spacing={1} className="cdn-box" sx={{ alignItems: 'center' }}>
+          <Box component="code" sx={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 15, color: '#94a3b8' }}>
+            npm i {CATALOG.meta.npm}
+          </Box>
+          <Box component="code" sx={{ fontFamily: 'JetBrains Mono, monospace', fontSize: 13, color: '#64748b', wordBreak: 'break-all', textAlign: 'center' }}>
+            {CATALOG.meta.cdn}
+          </Box>
+        </Stack>
       </Box>
 
       <Container maxWidth={false} className="main-container" ref={mainRef}>

@@ -1,22 +1,47 @@
 {
-  "name": "@jeff-aporta/geometry",
+  "name": "@jeff-aporta/geometry-2d",
   "version": "1.0.0",
-  "description": "Vec2, Rectangle, Circle y Segment — hitboxes y colisiones 2D en JavaScript puro. Demos en jeff-aporta.github.io/jeff-geometry",
+  "description": "2D collision geometry for JavaScript — Vec2, Rectangle, Circle, Segment. Zero dependencies.",
   "main": "dist/jeff-geometry.js",
-  "files": ["dist", "src"],
+  "exports": {
+    ".": "./dist/jeff-geometry.js",
+    "./min": "./dist/jeff-geometry.min.js"
+  },
+  "files": [
+    "dist",
+    "src",
+    "README.md"
+  ],
   "scripts": {
     "build": "node scripts/build.js",
-    "test": "node tests/run.js"
+    "test": "node tests/run.js",
+    "prepublishOnly": "npm run build && npm run test"
   },
   "repository": {
     "type": "git",
     "url": "https://github.com/Jeff-Aporta/jeff-geometry.git"
   },
-  "keywords": ["geometry", "collision", "aabb", "hitbox", "vec2", "circle", "segment", "game-dev", "javascript", "jeff-aporta"],
+  "keywords": [
+    "geometry",
+    "2d",
+    "collision",
+    "collision-detection",
+    "aabb",
+    "hitbox",
+    "vec2",
+    "circle",
+    "segment",
+    "game-dev",
+    "javascript",
+    "jeff-aporta",
+    "jeff-geometry"
+  ],
   "homepage": "https://jeff-aporta.github.io/jeff-geometry/",
   "bugs": {
     "url": "https://github.com/Jeff-Aporta/jeff-geometry/issues"
   },
-  "license": "MIT",
-  "author": "Jeffrey Agudelo"
+  "author": "Jeffrey Agudelo <Jeff Aporta Programación>",
+  "publishConfig": {
+    "access": "public"
+  }
 }
