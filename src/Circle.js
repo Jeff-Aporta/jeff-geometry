@@ -65,11 +65,6 @@ class Circle {
     return dx * dx + dy * dy <= this.r * this.r;
   }
 
-  /** Alias semántico. */
-  collidePoint(x, y) {
-    return this.containsPoint(x, y);
-  }
-
   /**
    * Colisión círculo–AABB: punto más cercano en el rect al centro del círculo.
    * @param {Rectangle} rect
@@ -82,9 +77,9 @@ class Circle {
     return dx * dx + dy * dy <= this.r * this.r;
   }
 
-  /** Alias del sketch Circle-Rectangle-collide. */
-  collideRect(rect) {
-    return this.intersectsRect(rect);
+  /** ¿Toca este círculo un segmento? (delegado en Segment). @param {Segment} seg */
+  intersectsSegment(seg) {
+    return seg.intersectsCircle(this);
   }
 
   clone() {

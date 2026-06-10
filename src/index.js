@@ -9,5 +9,5 @@
     root.JeffGeometry = factory();
   }
 })(typeof globalThis !== "undefined" ? globalThis : this, function () {
-  return { Vec2, Circle, Rectangle };
+  return { Vec2, Circle, Rectangle, Segment };
 });

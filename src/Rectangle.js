@@ -53,10 +53,6 @@ class Rectangle {
     return this;
   }
 
-  setSize(w, h) {
-    return this.resize(w, h);
-  }
-
   /**
    * @param {number | Vec2 | { x: number, y: number }} x
    * @param {number} [y]
@@ -67,11 +63,6 @@ class Rectangle {
       x = x.x;
     }
     return x >= this.left && x <= this.right && y >= this.top && y <= this.bottom;
-  }
-
-  /** Alias semántico para juegos. @param {Rectangle} other */
-  collideRect(other) {
-    return this.intersects(other);
   }
 
   /** Intersección AABB (solapamiento de áreas). @param {Rectangle} other */
@@ -91,6 +82,11 @@ class Rectangle {
     const right = Math.max(this.right, other.right);
     const bottom = Math.max(this.bottom, other.bottom);
     return new Rectangle(left, top, right - left, bottom - top);
+  }
+
+  /** ¿Toca este rectángulo un segmento? (delegado en Segment). @param {Segment} seg */
+  intersectsSegment(seg) {
+    return seg.intersectsRect(this);
   }
 
   clone() {

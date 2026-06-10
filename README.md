@@ -1,6 +1,6 @@
 # Jeff Geometry
 
-Librería JavaScript pura para **Circle**, **Rectangle** y **Vec2** — hitboxes y colisiones 2D sin p5.js.
+Librería JavaScript pura para **Vec2**, **Rectangle**, **Circle** y **Segment** — hitboxes y colisiones 2D sin p5.js.
 
 Usada en [Flappy Bird (Jeff Aporta)](https://jeff-aporta.github.io/flappy-bird/) y documentada en el tutorial de geometría del canal.
 
@@ -18,11 +18,19 @@ Usada en [Flappy Bird (Jeff Aporta)](https://jeff-aporta.github.io/flappy-bird/)
 
 ## API
 
+### Vec2
+`from`, `clone`, `add`, `addXY`, `dist`, `distSq`
+
 ### Rectangle
-`move`, `moveTo`, `resize`, `vertices`, `containsPoint`, `intersects`, `collideRect`, `union`
+`move`, `moveTo`, `resize`, `vertices`, `containsPoint`, `intersects`, `intersectsSegment`, `union`
 
 ### Circle
-`move`, `moveTo`, `resize`, `containsPoint`, `toRect`, `intersectsRect`, `collideRect`
+`move`, `moveTo`, `resize`, `containsPoint`, `toRect`, `intersectsRect`, `intersectsSegment`
+
+### Segment
+`fromPoints`, `closestPointTo`, `intersectsSegment`, `intersectionPoint`, `intersectsCircle`, `intersectsRect`
+
+Todas las pruebas de colisión son **O(1)**; el coste constante varía — ver `projects/tutoriales/geometry-cap01/complejidad-intersecciones.md`.
 
 ## Publicar (GitHub + jsDelivr)
 
@@ -33,15 +41,18 @@ git push -u origin master
 git tag v1.0.0 && git push origin v1.0.0
 ```
 
-En GitHub: **Settings → Pages → GitHub Actions** (workflow `.github/workflows/pages.yml` despliega `landing/`).
+En GitHub: **Settings → Pages → GitHub Actions** (workflow despliega la raíz del repo).
 
 Landing: https://jeff-aporta.github.io/jeff-geometry/
 
-## Landing + demos
+## Landing (SPA)
 
-Query params:
-- `?lib=rectangle` / `?lib=circle` / `?lib=all`
-- `?demo=rectangle-intersect` — enlace directo a un método
+Un solo `index.html` en la raíz — React + MUI + Babel (sin `crossorigin` en scripts).
+
+Navegación con query param **`s`**:
+- `?` o `?s=home` — todo el catálogo
+- `?s=rectangle` / `?s=circle` — sección
+- `?s=rectangle-intersect` — método concreto (deep link)
 
 ## Desarrollo
 
