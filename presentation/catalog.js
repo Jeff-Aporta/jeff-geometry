@@ -3,6 +3,12 @@ window.GEOMETRY_CATALOG = {
   meta: {
     cdn: "https://cdn.jsdelivr.net/gh/Jeff-Aporta/jeff-geometry@1.0.0/dist/jeff-geometry.js",
     repo: "https://github.com/Jeff-Aporta/jeff-geometry",
+    demo: "https://jeff-aporta.github.io/jeff-geometry/",
+    youtube: "https://www.youtube.com/watch?v=My3emy3Szqs",
+    flappy: "https://jeff-aporta.github.io/flappy-bird/",
+    whatsapp: "https://wa.link/1tmqmt",
+    telegram: "https://t.me/jeffAporta",
+    channel: "https://www.youtube.com/@JeffAporta",
   },
   sections: [
     {

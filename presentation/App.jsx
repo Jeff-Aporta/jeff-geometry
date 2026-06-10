@@ -302,7 +302,7 @@ function App() {
 
   const heroSub = view.mode === 'demo'
     ? `Demostración: ${view.demo}`
-    : 'Circle, Rectangle, Segment y Vec2 — librería pura JavaScript para hitboxes y colisiones 2D.';
+    : 'Vec2, Rectangle, Circle y Segment — librería JavaScript pura para hitboxes y colisiones 2D. Explora cada método con fórmula, demo interactiva y código listo para copiar.';
 
   const sections = CATALOG.sections.filter((sec) => {
     if (view.mode === 'lib') return sec.id === view.lib;
@@ -339,6 +339,16 @@ function App() {
             </Button>
             <Button
               size="small"
+              href={CATALOG.meta.youtube}
+              target="_blank"
+              rel="noopener"
+              startIcon={<iconify-icon icon="mdi:youtube" width="18" />}
+              sx={{ textTransform: 'none', color: '#f87171', border: '1px solid rgba(248,113,113,0.35)', borderRadius: 999 }}
+            >
+              Tutorial
+            </Button>
+            <Button
+              size="small"
               href={`${CATALOG.meta.repo}/releases`}
               target="_blank"
               rel="noopener"
@@ -360,6 +370,16 @@ function App() {
         </Typography>
         <Stack direction="row" spacing={1.5} justifyContent="center" flexWrap="wrap" sx={{ mb: 2, px: 2 }}>
           <Button
+            href={CATALOG.meta.youtube}
+            target="_blank"
+            rel="noopener"
+            variant="contained"
+            startIcon={<iconify-icon icon="mdi:youtube" width="20" />}
+            sx={{ bgcolor: '#ef4444', color: '#fff', textTransform: 'none', '&:hover': { bgcolor: '#dc2626' } }}
+          >
+            Ver tutorial en YouTube
+          </Button>
+          <Button
             href={CATALOG.meta.repo}
             target="_blank"
             rel="noopener"
@@ -370,14 +390,14 @@ function App() {
             Repositorio en GitHub
           </Button>
           <Button
-            href={CATALOG.meta.repo}
+            href={CATALOG.meta.flappy}
             target="_blank"
             rel="noopener"
             variant="outlined"
-            startIcon={<iconify-icon icon="mdi:source-branch" width="20" />}
+            startIcon={<iconify-icon icon="mdi:gamepad-variant" width="20" />}
             sx={{ borderColor: 'rgba(74,222,128,0.4)', color: '#4ade80', textTransform: 'none' }}
           >
-            Ver código fuente
+            Flappy Bird (usa esta lib)
           </Button>
         </Stack>
         <Box className="cdn-box">{CATALOG.meta.cdn}</Box>
@@ -417,14 +437,31 @@ function App() {
       </Container>
 
       <footer className="site-foot">
-        <Stack direction="row" spacing={2} justifyContent="center" flexWrap="wrap" alignItems="center">
-          <a href={CATALOG.meta.repo}>
-            <iconify-icon icon="mdi:github" width="16" /> GitHub
-          </a>
-          <span>·</span>
-          <a href="https://jeff-aporta.github.io/flappy-bird/">Flappy Bird (usa esta lib)</a>
-          <span>·</span>
-          <span>Jeff Aporta Programación</span>
+        <Stack spacing={1.5} alignItems="center">
+          <Stack direction="row" spacing={2} justifyContent="center" flexWrap="wrap" alignItems="center">
+            <a href={CATALOG.meta.repo} target="_blank" rel="noopener">
+              <iconify-icon icon="mdi:github" width="16" /> GitHub
+            </a>
+            <span>·</span>
+            <a href={CATALOG.meta.youtube} target="_blank" rel="noopener">
+              <iconify-icon icon="mdi:youtube" width="16" /> Tutorial
+            </a>
+            <span>·</span>
+            <a href={CATALOG.meta.flappy} target="_blank" rel="noopener">Flappy Bird</a>
+            <span>·</span>
+            <a href={CATALOG.meta.channel} target="_blank" rel="noopener">Canal YouTube</a>
+          </Stack>
+          <Stack direction="row" spacing={2} justifyContent="center" flexWrap="wrap" alignItems="center" sx={{ opacity: 0.85 }}>
+            <a href={CATALOG.meta.whatsapp} target="_blank" rel="noopener">
+              <iconify-icon icon="mdi:whatsapp" width="16" /> WhatsApp
+            </a>
+            <span>·</span>
+            <a href={CATALOG.meta.telegram} target="_blank" rel="noopener">
+              <iconify-icon icon="mdi:telegram" width="16" /> Telegram
+            </a>
+            <span>·</span>
+            <span>Jeff Aporta Programación</span>
+          </Stack>
         </Stack>
       </footer>
     </Box>
